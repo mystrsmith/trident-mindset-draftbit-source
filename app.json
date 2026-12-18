@@ -12,9 +12,10 @@
         "NSAppleMusicUsageDescription": "This app uses the media player to play audio.",
         "NSPhotoLibraryUsageDescription": "Allow photo access to update your profile picture.",
         "NSPhotoLibraryAddUsageDescription": "Allow photo access to update your profile picture.",
-        "NSAdvertisingAttributionReportEndpoint": "https://appsflyer-skadnetwork.com/"
+        "NSAdvertisingAttributionReportEndpoint": "https://appsflyer-skadnetwork.com/",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to provide personalized content and features."
       },
-      "buildNumber": "5.551.0",
+      "buildNumber": "5.558.0",
       "supportsTablet": true,
       "usesAppleSignIn": true,
       "bundleIdentifier": "com.pikwxwpq5b1i.plgj6rakapp",
@@ -178,7 +179,7 @@
       ]
     ],
     "privacy": "unlisted",
-    "version": "5.551.0",
+    "version": "5.558.0",
     "platforms": [
       "ios",
       "android",

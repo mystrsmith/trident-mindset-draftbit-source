@@ -78,6 +78,21 @@ const WelcomeScreen = props => {
       text: 'Nothing has had the impact on my life that this app has.',
       author: 'James',
     },
+    {
+      id: 10,
+      text: "I've tried every self-help app out there. This is the only one I still open every single day.",
+      author: 'Marcus',
+    },
+    {
+      id: 11,
+      text: 'Six months in and I am a completely different person. My family noticed before I did.',
+      author: 'Tanya',
+    },
+    {
+      id: 12,
+      text: 'Real talk, no fluff. Exactly what I needed.',
+      author: 'Derek',
+    },
   ]);
   const isFocused = useIsFocused();
   React.useEffect(() => {

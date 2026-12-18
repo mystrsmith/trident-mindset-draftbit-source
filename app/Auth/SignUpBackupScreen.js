@@ -484,7 +484,7 @@ const SignUpBackupScreen = props => {
                         await XanoBackendApi.signUpPOST(Constants, {
                           avatar: image,
                           code_id: Constants['APPLIED_REDEEM_CODE']?.id,
-                          email: email,
+                          email: email.toLowerCase().trim(),
                           name: name,
                           password: password,
                           phone_number: phone,
